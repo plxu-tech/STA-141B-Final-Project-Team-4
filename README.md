@@ -3,5 +3,3 @@ This project examines changes in U.S. bachelor's degree fields from the 2020–2
 
 # Group Member
 Ying Zha, Jiayi Cao, Congdi Yan, Paris Xu
-
-# How to run the analysis
